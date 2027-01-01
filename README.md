@@ -1,5 +1,5 @@
 # ladv-datenformate
-[Issues](https://github.com/leichtathletik/ladv-datenformate/issues) und [Beispiel Dateien](https://github.com/leichtathletik/ladv-datenformate/tree/master/samples) zu den LADV Datenformaten.
+[Issues](https://github.com/leichtathletik/ladv-datenformate/issues) und [Beispiel Dateien](https://github.com/leichtathletik/ladv-datenformate/tree/main/samples) zu den LADV Datenformaten.
 Hauptinformationsseite zu den LADV Datenformaten: [ladv.de/entwickler](https://ladv.de/entwickler).
 
 ## Ergebnisdaten Version 0.3
