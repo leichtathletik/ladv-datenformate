@@ -22,7 +22,7 @@ Hauptinformationsseite zu den LADV Datenformaten: [ladv.de/entwickler](https://l
 
 ## Stammdaten
 
-- Dokumentation: [auf GitHub](doc/stammdatan.md) | [PDF](https://html.ladv.de/api/2021-04-20-LADV-Stammdaten-Datenformat.pdf)
+- Dokumentation: [auf GitHub](doc/stammdaten.md) | [PDF](https://html.ladv.de/api/2021-04-20-LADV-Stammdaten-Datenformat.pdf)
 - XML-Schema Datei: [offizielles Schema](https://html.ladv.de/format/structuredata/1.0/structuredata.xsd)
 
 ## Altersklassencodes
